@@ -152,6 +152,11 @@ export default function Calculator() {
 
     return (
         <div className='container-calculator'>
+            <p style={{
+                marginBottom: 50,
+                fontSize: 50,
+                textAlign: 'center'
+            }}>КАЛЬКУЛЯТОР</p>
             <div>
                 <div className="calculator">
                     <div className="calculator-result">
