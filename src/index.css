@@ -147,7 +147,7 @@ code {
 .calculator-panel ul {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 50px;
+  gap: 40px;
   justify-content: center;
   place-content: center;
 }

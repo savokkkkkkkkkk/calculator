@@ -12,6 +12,7 @@ export default function Calculator() {
         } else {
             let clickedItem: any = event.target
             setResult(result + clickedItem.textContent)
+
         } 
     } 
 
@@ -134,7 +135,7 @@ export default function Calculator() {
                 setTimeout(() => {
                     setResult('')
                 }, 1.5*1000)
-                setResult('Результат добавлен')
+                setResult('Результат добавлен (внизу)')
                 setResults([...results, example])
             }
         }
@@ -164,6 +165,7 @@ export default function Calculator() {
                     </div>
                     <div className="calculator-panel">
                         <ul>
+                            <li onClick={handleAddToResult} id='0'>0</li>
                             <li onClick={handleAddToResult} id='1'>1</li>
                             <li onClick={handleAddToResult} id='2'>2</li>
                             <li onClick={handleAddToResult} id='3'>3</li>
